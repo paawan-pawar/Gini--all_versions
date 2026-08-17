@@ -1,0 +1,42 @@
+appId: com.android.chrome
+name: "Validate Get 8 Slices of Large Pizza @ 499 + 50 Cashback"
+---
+# Open Play Store link
+- launchApp
+- tapOn: "Search or type URL"
+- inputText: "https://play.google.com/store/apps/details?id=com.Dominos"
+- pressKey: Enter
+- extendedWait: 5000
+
+# Install app if needed
+- tapOn: "Install"
+  optional: true
+- extendedWait: 8000
+
+# Return to home and launch app
+- pressKey: HOME
+- extendedWait: 2000
+
+# Try to find and launch the app
+- tapOn: "Dominos"
+  optional: true
+- extendedWait: 3000
+
+# Navigate to cart/checkout area
+- tapOn: "Cart"
+  optional: true
+- tapOn: "Checkout"
+  optional: true
+
+# Apply the promo code
+- tapOn: "Promo code"
+  optional: true
+- tapOn: "Enter code"
+  optional: true
+- inputText: "GPT01UA6DYB2S8"
+- tapOn: "Apply"
+  optional: true
+
+# Wait and capture result
+- extendedWait: 3000
+- takeScreenshot: offer_validation_result

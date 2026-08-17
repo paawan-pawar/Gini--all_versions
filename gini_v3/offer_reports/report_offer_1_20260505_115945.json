@@ -1,0 +1,16 @@
+{
+  "offer_id": 1,
+  "title": "Get 8 Slices of Large Pizza @ ₹499 + ₹50 Cashback",
+  "code": "GPT01UA6DYB2S8",
+  "status": "invalid",
+  "validated_at": "2026-05-05 11:59:45",
+  "expiry_date": "2026-06-30",
+  "days_until_expiry": 55,
+  "requirements": {
+    "min_spend": 1,
+    "max_discount": 1,
+    "exclusions": "margherita) at 499 upon redeeming the offer",
+    "new_users_only": true
+  },
+  "warning": null
+}

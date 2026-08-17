@@ -1,0 +1,13 @@
+# Gini data files
+*.pyc
+__pycache__/
+.env
+data/screenshots/*.png
+data/reports/**/*.json
+data/cart_states/*.json
+data/offers/*.json
+data/ui_dump.xml
+ui_dump.xml
+*.egg-info/
+dist/
+build/

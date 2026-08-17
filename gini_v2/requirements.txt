@@ -1,0 +1,30 @@
+# Gini v2.0 — Agentic Offer Validator
+
+# AI / LLM
+google-genai>=1.0.0
+
+# Image processing
+Pillow>=10.3.0
+opencv-python>=4.10.0.84
+numpy>=1.26.4
+
+# Data validation
+pydantic>=2.7.0
+
+# Environment / config
+python-dotenv>=1.0.1
+
+# HTTP
+requests>=2.32.0
+
+# Rich terminal UI
+rich>=13.7.0
+
+# Scheduling
+apscheduler>=3.10.4
+
+# Web validation (optional — install when needed)
+# playwright>=1.44.0
+
+# XML parsing (stdlib, no install needed)
+# xml.etree.ElementTree
